@@ -329,13 +329,6 @@ Sebelum digunakan lebih luas, beberapa peningkatan teknis yang disarankan:
 - Buat pemilihan elemen video lebih eksplisit dan tangani kegagalan snapshot.
 - Dokumentasikan field API berdasarkan respons aktual, bukan asumsi ketersediaan semua field.
 
-## Kredit
-
-Informasi kredit yang tercantum di dalam source:
-
-- Developer: `@redXunits`
-- Enhancement credit pada UI: `@Anonyme0001s_bot`
-- Footer UI: `@redXunits`
 
 Nama dan atribusi di atas disalin dari teks source yang diberikan. Pastikan izin penggunaan, atribusi, dan lisensi distribusi proyek telah dikonfirmasi kepada pemilik yang berhak.
 
