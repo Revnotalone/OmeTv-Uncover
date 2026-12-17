@@ -1,5 +1,5 @@
 
-// Developer: @redXunits
+// Developer: Vaa
 
 let apiKey = "yourapi"; // Insert your ipgeolocation.io API key here
 
